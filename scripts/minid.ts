@@ -41,7 +41,7 @@ document.addEventListener("DOMContentLoaded", function () {
         uiShowHide(false);
     }
 
-    document.querySelectorAll('#context #commands .cmdListing').forEach((el, _key, _parent) => {
+    document.querySelectorAll('#context #commandsdiv .cmdListing').forEach((el, _key, _parent) => {
         el.addEventListener('click', _e => selectCommand((el as HTMLDivElement).dataset['cmd'] ?? ''))
     });
 

@@ -48,7 +48,7 @@
                             <div id="tryme" class="center">Give it a try</div>
                             <div id="context">
                                 <div id="botheading"><%- inliner('assets/images/svg/logo.svg') %> Taunt Bot</div>
-                                <div id="commands">
+                                <div id="commandsdiv">
                                     <% (commands || []).forEach(command => { %>
                                         <div class="cmdListing" data-cmd="<%= command.slashCommand.substring(1) %>">
                                             <div class="slash"><%= command.slashCommand %></div>
@@ -149,6 +149,6 @@
             </section>
         </div>
     </div>
-    <script src="/assets/js/minid.js?v1" nonce="<%= cspNonce %>" defer></script>
+    <script src="/assets/js/minid.js?v2" nonce="<%= cspNonce %>" defer></script>
 </body>
 </html>
