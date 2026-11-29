@@ -1,6 +1,6 @@
 {
   "name": "nodejs-web-template",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "A nodejs web project",
   "keywords": [
     "web",
@@ -33,13 +33,13 @@
     "ejs": "7.0.2",
     "express": "5.3.0",
     "lru-cache": "^11.5.3",
-    "tauntbot": "^5.0.2",
+    "tauntbot": "^5.1.1",
     "yaml": "^2.9.1"
   },
   "devDependencies": {
     "@sindresorhus/tsconfig": "9.0.0",
     "@types/express": "^5.0.6",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "forking-build-shit": "1.1.9",
     "node-gyp": "^13.1.0",
     "realfavicon": "^0.9.3",
@@ -48,9 +48,9 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.16.1",
+      "version": "12.23.0",
       "onFail": "download"
     }
   },
-  "packageManager": "pnpm@12.16.1"
+  "packageManager": "pnpm@12.23.0"
 }
